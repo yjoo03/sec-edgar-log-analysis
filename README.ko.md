@@ -59,7 +59,3 @@ images/             README에 쓰인 그림
 - EDGAR 로그 파일 데이터셋과 공시 페이지: 미국 증권거래위원회(SEC) (https://www.sec.gov/dera/data/edgar-log-file-data-set.html)
 - 미국 주 경계: 미국 인구조사국(Census Bureau) 지도 경계 파일 (cb_2018_us_state_20m)
 - IP→지역 표와 데이터 샘플은 수업에서 제공받았습니다.
-
-## 배경
-
-UW–Madison CS 320 수업 프로젝트로 시작했습니다. Part 1~3은 팀원 한 명과 함께, Part 4는 혼자 했습니다. 이 저장소는 포트폴리오용으로 정리한 버전입니다.
