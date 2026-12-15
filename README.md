@@ -59,7 +59,3 @@ images/             figures used in this README
 - EDGAR log file data set and filing pages: U.S. Securities and Exchange Commission (https://www.sec.gov/dera/data/edgar-log-file-data-set.html)
 - US state boundaries: U.S. Census Bureau cartographic boundary file (cb_2018_us_state_20m)
 - IP-to-region table and data samples were provided with the course.
-
-## Background
-
-This started as a course project in CS 320 at the University of Wisconsin–Madison. Parts 1–3 were done with a teammate and Part 4 was individual work. This repository is a cleaned-up version for my portfolio.
